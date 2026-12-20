@@ -234,3 +234,10 @@ UTF-8, no BOM. · UTF-8，无 BOM。
 Original paper: Q15 figure embedded (TikZ in MD); Q16–Q19 no figures.  
 Reference key: web-circulated answers (officiality unverified), all 19 items independently re-derived; divergences in `key/answer_key_bilingual.md` § Errata.  
 原卷仅 Q15 含配图（MD 内嵌 TikZ），Q16–Q19 无配图。标答源自网传参考答案并经全卷独立验算，不一致处见 `key/answer_key_bilingual.md` 勘误。
+
+---
+
+## License | 许可
+
+Original contributions are licensed under [MITNC-1.0](LICENSE). Third-party materials retain their original terms.
+本项目原创内容采用 [MITNC-1.0](LICENSE)。第三方材料沿用原授权条款。
